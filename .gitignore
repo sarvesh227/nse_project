@@ -1,0 +1,34 @@
+# Virtual environments
+venv/
+orb_env/
+env/
+.venv/
+
+# Environment variables (secrets)
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+
+# Cache directory
+.cache/
+
+# Logs
+logs/
+
+# Angel One scrip master (42MB - too large for GitHub)
+angel_scrip_master.json
+
+# ML model artifacts (large binary files)
+ml/*.joblib
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

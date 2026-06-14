@@ -1,0 +1,38 @@
+# ── Core ─────────────────────────────────────────────────────────────────────
+pandas>=2.2.0
+numpy>=1.26.0
+pytz>=2024.1
+requests>=2.31.0
+
+# ── Display ───────────────────────────────────────────────────────────────────
+rich>=13.7.0
+
+# ── Angel One SmartAPI (primary real-time data source, free with account) ─────
+# Sign up at: https://smartapi.angelbroking.com
+smartapi-python>=1.3.0
+pyotp>=2.9.0
+
+# ── Environment / credentials ─────────────────────────────────────────────────
+python-dotenv>=1.0.0
+
+# ── Legacy / support ──────────────────────────────────────────────────────────
+lxml>=4.9.0
+websocket-client>=1.9.0
+multitasking>=0.0.7
+
+# ── tvDatafeed (primary daily historical source, no API key required) ─────────
+# Install from GitHub for latest NSE support:
+#   pip install --upgrade --no-cache-dir git+https://github.com/rongardF/tvdatafeed.git
+
+# ── yfinance (kept as emergency last-resort fallback only) ────────────────────
+# Can be removed once Angel One credentials are configured.
+yfinance>=0.2.36
+
+# ── API / Simulation Layer ────────────────────────────────────────────────────
+fastapi>=0.109.0
+uvicorn>=0.27.0
+
+# ── Machine Learning Engine ───────────────────────────────────────────────────
+xgboost>=2.0.0
+scikit-learn>=1.3.0
+joblib>=1.3.0
